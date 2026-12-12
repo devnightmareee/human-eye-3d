@@ -7,9 +7,19 @@ An interactive Three.js (WebGL + GLSL) project to understand the anatomy, optics
 
 **سازنده / Author:** پارسا دریابر / dev_nightmare ([devnightmareee](https://github.com/devnightmareee))
 
+**🌐 نمونه آنلاین / Live demo:** https://human-eye-3d.devparsa.workers.dev/
+
 **تقدیر ویژه / Special thanks:** سرکار آقای **نجف نجفی** — معلم و راهنمای این پروژه که با کمک و حمایت‌هایشان این اثر شکل گرفت. / Special gratitude to **Najaf Najafi**, the teacher and mentor of this project, whose help and support made it possible.
 
 ---
+
+## فایل‌ها / Files
+
+| فایل | توضیح |
+|---|---|
+| [`index.html`](./index.html) | نسخه اصلی سه‌بعدی (desktop) |
+| [`responsive.html`](./responsive.html) | نسخه ریسپانسیو — بهینه‌شده برای موبایل، تبلت و تخته‌های هوشمند (bottom-sheet panels, safe-area, touch targets, double-tap reset) |
+
 
 ## ویژگی‌ها / Features
 
